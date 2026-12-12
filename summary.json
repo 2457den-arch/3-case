@@ -1,0 +1,98 @@
+{
+  "source_orders": 136006,
+  "first_order_at": "2025-04-17 12:23:38.983054",
+  "last_order_at": "2026-09-29 11:42:30.500979",
+  "ordinary_order_users": 29283,
+  "ordinary_orders": 96721,
+  "ordinary_order_statuses": {
+    "failed": 37856,
+    "paid": 47489,
+    "pending": 11376
+  },
+  "after_failure": {
+    "all_first_failed_users": 13346,
+    "excluded_recent_users": 2611,
+    "mixed_first_status_users": 0,
+    "cohort_users": 10735,
+    "windows": [
+      {
+        "Days": 1,
+        "Users": 10735,
+        "UsersWithPaidOrder": 1642,
+        "Share": 0.1529576152771309
+      },
+      {
+        "Days": 7,
+        "Users": 10735,
+        "UsersWithPaidOrder": 2507,
+        "Share": 0.2335351653469958
+      },
+      {
+        "Days": 30,
+        "Users": 10735,
+        "UsersWithPaidOrder": 2908,
+        "Share": 0.27088961341406614
+      }
+    ]
+  },
+  "repeat_purchase": {
+    "monthly_period_ids": [
+      "1"
+    ],
+    "all_monthly_first_buyers": 19029,
+    "excluded_recent_buyers": 8766,
+    "mixed_first_period_users": 0,
+    "cohort_users": 10263,
+    "windows": [
+      {
+        "Days": 30,
+        "Users": 10263,
+        "UsersWithRepeatOrder": 3809,
+        "Share": 0.37113904316476665
+      },
+      {
+        "Days": 45,
+        "Users": 10263,
+        "UsersWithRepeatOrder": 6546,
+        "Share": 0.6378251973107278
+      },
+      {
+        "Days": 90,
+        "Users": 10263,
+        "UsersWithRepeatOrder": 6841,
+        "Share": 0.6665692292701939
+      }
+    ]
+  },
+  "failure_concentration": {
+    "users_with_failed_orders": 18621,
+    "failed_orders": 37856,
+    "top_users": 1863,
+    "top_users_actual_share": 0.1000483325277912,
+    "top_failed_orders": 12427,
+    "top_failed_order_share": 0.32827028740490277,
+    "more_than_half_hypothesis_supported": false,
+    "distribution": [
+      {
+        "FailedOrdersPerUser": "1",
+        "Users": 10610,
+        "FailedOrders": 10610
+      },
+      {
+        "FailedOrdersPerUser": "2-4",
+        "Users": 6497,
+        "FailedOrders": 16215
+      },
+      {
+        "FailedOrdersPerUser": "5-9",
+        "Users": 1278,
+        "FailedOrders": 7966
+      },
+      {
+        "FailedOrdersPerUser": "10+",
+        "Users": 236,
+        "FailedOrders": 3065
+      }
+    ]
+  }
+}

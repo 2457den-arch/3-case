@@ -1,0 +1,14 @@
+[
+  {
+    "file": "orders.csv",
+    "rows": 136006,
+    "source_sha256": "86a5e2f03f34ca69d2c60ba98d039a540f7e1620b5e3fe50837bfe0f28694adb",
+    "prepared_sha256": "c08a7e2bf832525588ce5d0b88becb1e62434762163bea96976493cd600a812c"
+  },
+  {
+    "file": "product_periods.csv",
+    "rows": 4,
+    "source_sha256": "76d8d3bcb68889758493f1090d607126bb7f204b5fffceee7ede9b4a765cf9f6",
+    "prepared_sha256": "412974c0ef8188b55c5e3c7b9a8ac06e019396938bc8eb3e6c7c31af1d6cf6f0"
+  }
+]
